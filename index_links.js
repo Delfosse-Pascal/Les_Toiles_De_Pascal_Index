@@ -2514,5 +2514,17 @@
     {
         "href":  "200_Iconnes_Pastel/index.html",
         "text":  "200 Iconnes Pastel"
+    },
+    {
+        "href":  "Mystique_Gore/index.html",
+        "text":  "Mystique Gore"
+    },
+    {
+        "href":  "Histoires_Mysterieuses/index.html",
+        "text":  "Histoires Mysterieuses"
+    },
+    {
+        "href":  "Histoires_Mysterieuses_2026/index.html",
+        "text":  "Histoires Mysterieuses 2026"
     }
 ];
