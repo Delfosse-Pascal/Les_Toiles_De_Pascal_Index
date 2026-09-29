@@ -1669,7 +1669,7 @@
     }
 
     function getCategory(item) {
-      const hay = (item.text + " " + item.href).toLowerCase();
+      const hay = (item.text + " " + String(item.href).replace(/[^\/]*\.html?$/i, "")).toLowerCase();
 
       if (/pinterest|flickr|tumblr|youtube|x\.com|accueil original/.test(hay)) {
         return "Reseaux et pages diverses";
