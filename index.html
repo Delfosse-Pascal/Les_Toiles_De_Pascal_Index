@@ -1,0 +1,2103 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ressources Gratuites Pour Webmasters et Createurs</title>
+  <meta name="description" content="Nouvelle page d'accueil animee avec annuaire complet de toutes les URL du site, recherche locale et categories organisees.">
+
+  <link rel="canonical" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/">
+
+  <link rel="icon" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/favicondepascal.png" type="image/png">
+  <link rel="icon" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/favicondepascal.ico" type="image/x-icon">
+  <link rel="shortcut icon" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/favicondepascal.ico" type="image/x-icon">
+
+  <link rel="stylesheet" type="text/css" href="style.css?v=4">
+  <link rel="stylesheet" type="text/css" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/style.css">
+  <link rel="stylesheet" type="text/css" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/style.css?v=4">
+  <link rel="stylesheet" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/basedusite.css">
+
+  <script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/script.js"></script>
+  <script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/menu.js" defer></script>
+  <script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/couleurs.js"></script>
+
+  <style>
+    :root {
+      --bg: #f7f0e3;
+      --bg-soft: rgba(255, 251, 242, 0.86);
+      --card: rgba(255, 251, 245, 0.9);
+      --line: rgba(89, 62, 38, 0.14);
+      --text: #2d2118;
+      --muted: #6e5848;
+      --accent: #d86f2d;
+      --accent-strong: #b84d16;
+      --accent-soft: rgba(216, 111, 45, 0.14);
+      --green: #215c50;
+      --green-soft: rgba(33, 92, 80, 0.14);
+      --shadow: 0 24px 70px rgba(56, 31, 15, 0.12);
+      --radius-xl: 30px;
+      --radius-lg: 22px;
+      --radius-md: 16px;
+      --radius-sm: 12px;
+      --max: 1280px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: var(--text);
+      font-family: "Trebuchet MS", Verdana, sans-serif;
+      line-height: 1.55;
+      background:
+        radial-gradient(circle at 12% 10%, rgba(255, 193, 112, 0.34), transparent 18%),
+        radial-gradient(circle at 90% 12%, rgba(97, 169, 145, 0.18), transparent 18%),
+        radial-gradient(circle at 50% 100%, rgba(255, 233, 196, 0.4), transparent 26%),
+        linear-gradient(180deg, #fbf6eb 0%, #f6efe2 48%, #f1e7d7 100%);
+      overflow-x: hidden;
+    }
+
+    body[data-theme="dark"] {
+      --bg: #171410;
+      --bg-soft: rgba(34, 28, 23, 0.9);
+      --card: rgba(40, 33, 27, 0.92);
+      --line: rgba(255, 233, 205, 0.12);
+      --text: #f4eadc;
+      --muted: #d4c2ab;
+      --accent: #ef8d46;
+      --accent-strong: #ffb073;
+      --accent-soft: rgba(239, 141, 70, 0.18);
+      --green: #9ed7c9;
+      --green-soft: rgba(158, 215, 201, 0.16);
+      --shadow: 0 24px 70px rgba(0, 0, 0, 0.32);
+      background:
+        radial-gradient(circle at 12% 10%, rgba(200, 120, 48, 0.16), transparent 18%),
+        radial-gradient(circle at 90% 12%, rgba(97, 169, 145, 0.12), transparent 18%),
+        radial-gradient(circle at 50% 100%, rgba(255, 233, 196, 0.08), transparent 26%),
+        linear-gradient(180deg, #171410 0%, #1d1813 48%, #221c17 100%);
+    }
+
+    body[data-theme="dark"] .hero,
+    body[data-theme="dark"] .panel-box,
+    body[data-theme="dark"] .featured-card,
+    body[data-theme="dark"] .overview-card,
+    body[data-theme="dark"] .search-card,
+    body[data-theme="dark"] .catalog-section,
+    body[data-theme="dark"] .footer-panel,
+    body[data-theme="dark"] .news-card,
+    body[data-theme="dark"] .top-link-card,
+    body[data-theme="dark"] .link-card,
+    body[data-theme="dark"] .stats-panel,
+    body[data-theme="dark"] .stats-gallery,
+    body[data-theme="dark"] .loader-card {
+      border-color: rgba(255, 240, 220, 0.08);
+    }
+
+    body[data-theme="dark"] .hero,
+    body[data-theme="dark"] .search-card,
+    body[data-theme="dark"] .catalog-section,
+    body[data-theme="dark"] .footer-panel,
+    body[data-theme="dark"] .featured-card,
+    body[data-theme="dark"] .overview-card,
+    body[data-theme="dark"] .top-link-card,
+    body[data-theme="dark"] .link-card {
+      background: rgba(32, 27, 22, 0.92);
+    }
+
+    body[data-theme="dark"] .stats-panel,
+    body[data-theme="dark"] .stats-gallery,
+    body[data-theme="dark"] .button.secondary,
+    body[data-theme="dark"] .section-link,
+    body[data-theme="dark"] .chip,
+    body[data-theme="dark"] .small-links a,
+    body[data-theme="dark"] .ticker,
+    body[data-theme="dark"] .fun-card-kicker,
+    body[data-theme="dark"] .search-input,
+    body[data-theme="dark"] .utility-button,
+    body[data-theme="dark"] .music-player {
+      background: rgba(45, 37, 31, 0.88);
+      color: var(--text);
+      border-color: rgba(255, 233, 205, 0.12);
+    }
+
+    body[data-theme="dark"] .ticker::before {
+      background: linear-gradient(to right, rgba(37, 31, 26, 0.98), rgba(37, 31, 26, 0));
+    }
+
+    body[data-theme="dark"] .ticker::after {
+      background: linear-gradient(to left, rgba(37, 31, 26, 0.98), rgba(37, 31, 26, 0));
+    }
+
+    body[data-theme="dark"] #nouveautes {
+      background:
+        radial-gradient(circle at top right, rgba(255, 198, 120, 0.14), transparent 28%),
+        radial-gradient(circle at bottom left, rgba(224, 104, 39, 0.08), transparent 32%),
+        linear-gradient(135deg, rgba(43, 33, 25, 0.92), rgba(32, 27, 22, 0.96));
+    }
+
+    body[data-theme="dark"] #nouveautes .news-card {
+      background: linear-gradient(135deg, rgba(50, 40, 32, 0.98), rgba(34, 28, 23, 0.94));
+    }
+
+    body[data-theme="dark"] .news-card:nth-child(3n + 1),
+    body[data-theme="dark"] .news-card:nth-child(3n + 2),
+    body[data-theme="dark"] .news-card:nth-child(3n),
+    body[data-theme="dark"] .fun-card.sun,
+    body[data-theme="dark"] .fun-card.mint,
+    body[data-theme="dark"] .fun-card.peach,
+    body[data-theme="dark"] .fun-card.sky,
+    body[data-theme="dark"] .fun-card.rose,
+    body[data-theme="dark"] .fun-card.sand {
+      background: linear-gradient(135deg, rgba(48, 39, 32, 0.98), rgba(34, 28, 23, 0.94));
+    }
+
+    body[data-theme="dark"] .link-card strong,
+    body[data-theme="dark"] .news-card h3,
+    body[data-theme="dark"] .top-link-card h3,
+    body[data-theme="dark"] .featured-card h3,
+    body[data-theme="dark"] .overview-card h3,
+    body[data-theme="dark"] .catalog-section h3,
+    body[data-theme="dark"] .footer-panel h3,
+    body[data-theme="dark"] .fun-card-title,
+    body[data-theme="dark"] .stats-item strong,
+    body[data-theme="dark"] .music-player-name {
+      color: #fff4e6;
+    }
+
+    body[data-theme="dark"] .link-card span,
+    body[data-theme="dark"] .news-card p,
+    body[data-theme="dark"] .top-link-card p,
+    body[data-theme="dark"] .featured-card p,
+    body[data-theme="dark"] .overview-card p,
+    body[data-theme="dark"] .catalog-section p,
+    body[data-theme="dark"] .footer-panel p,
+    body[data-theme="dark"] .section-head p,
+    body[data-theme="dark"] .search-note,
+    body[data-theme="dark"] .stats-item span,
+    body[data-theme="dark"] .fun-card-path,
+    body[data-theme="dark"] .music-player-note {
+      color: #dbcab4;
+    }
+
+    body[data-theme="dark"] .label,
+    body[data-theme="dark"] #nouveautes .label,
+    body[data-theme="dark"] .count-pill,
+    body[data-theme="dark"] .fun-card-kicker {
+      background: rgba(255, 243, 226, 0.1);
+      color: #ffd2a5;
+      border-color: rgba(255, 210, 165, 0.16);
+    }
+
+    body[data-theme="dark"] .link-card,
+    body[data-theme="dark"] .chip,
+    body[data-theme="dark"] .chip.active,
+    body[data-theme="dark"] .section-link,
+    body[data-theme="dark"] .button.secondary,
+    body[data-theme="dark"] .utility-button,
+    body[data-theme="dark"] .search-input,
+    body[data-theme="dark"] .small-links a {
+      color: #f4eadc;
+    }
+
+    body[data-theme="dark"] .chip.active {
+      background: rgba(239, 141, 70, 0.2);
+      border-color: rgba(255, 176, 115, 0.34);
+    }
+
+    body[data-theme="dark"] .search-input::placeholder {
+      color: rgba(244, 234, 220, 0.68);
+    }
+
+    body[data-theme="dark"] .catalog-section,
+    body[data-theme="dark"] .search-card,
+    body[data-theme="dark"] .footer-panel,
+    body[data-theme="dark"] .top-link-card,
+    body[data-theme="dark"] .overview-card,
+    body[data-theme="dark"] .featured-card,
+    body[data-theme="dark"] .news-card,
+    body[data-theme="dark"] .stats-panel,
+    body[data-theme="dark"] .stats-gallery,
+    body[data-theme="dark"] .music-player {
+      box-shadow: 0 18px 42px rgba(0, 0, 0, 0.24);
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .shell {
+      width: min(var(--max), calc(100% - 28px));
+      margin: 0 auto;
+    }
+
+    .social-menu {
+      position: relative;
+      z-index: 30;
+    }
+
+    .page-aura {
+      position: fixed;
+      z-index: 0;
+      border-radius: 50%;
+      filter: blur(12px);
+      opacity: 0.38;
+      pointer-events: none;
+      animation: floatBlob 14s ease-in-out infinite;
+    }
+
+    .page-aura.a {
+      top: 110px;
+      left: -80px;
+      width: 240px;
+      height: 240px;
+      background: radial-gradient(circle, rgba(255, 189, 120, 0.9), transparent 70%);
+    }
+
+    .page-aura.b {
+      top: 420px;
+      right: -40px;
+      width: 220px;
+      height: 220px;
+      background: radial-gradient(circle, rgba(109, 186, 161, 0.72), transparent 70%);
+      animation-delay: -5s;
+    }
+
+    .page-aura.c {
+      bottom: 40px;
+      left: 18%;
+      width: 200px;
+      height: 200px;
+      background: radial-gradient(circle, rgba(255, 214, 149, 0.7), transparent 72%);
+      animation-delay: -9s;
+    }
+
+    .page-content {
+      position: relative;
+      z-index: 2;
+      padding: 14px 0 56px;
+    }
+
+    .page-content.loading {
+      filter: blur(1px);
+    }
+
+    .loader-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 80;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      background: rgba(247, 240, 227, 0.82);
+      backdrop-filter: blur(8px);
+      transition: opacity 260ms ease, visibility 260ms ease;
+    }
+
+    .loader-overlay.hidden {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    .loader-card {
+      width: min(520px, 100%);
+      padding: 26px;
+      border-radius: 24px;
+      border: 1px solid rgba(255, 255, 255, 0.8);
+      background: rgba(255, 251, 244, 0.94);
+      box-shadow: 0 24px 80px rgba(56, 31, 15, 0.16);
+      text-align: center;
+    }
+
+    .loader-spinner {
+      width: 56px;
+      height: 56px;
+      margin: 0 auto 16px;
+      border-radius: 50%;
+      border: 5px solid rgba(216, 111, 45, 0.14);
+      border-top-color: var(--accent);
+      animation: spinLoader 1s linear infinite;
+    }
+
+    .loader-card h2 {
+      margin: 0 0 10px;
+      font-size: 1.6rem;
+    }
+
+    .loader-card p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .loader-error {
+      margin-top: 16px;
+      padding: 14px 16px;
+      border-radius: 16px;
+      background: rgba(184, 77, 22, 0.08);
+      border: 1px solid rgba(184, 77, 22, 0.18);
+      color: #7f3814;
+      text-align: left;
+    }
+
+    .hero {
+      position: relative;
+      overflow: hidden;
+      margin-top: 16px;
+      border-radius: var(--radius-xl);
+      border: 1px solid rgba(255, 255, 255, 0.75);
+      background:
+        linear-gradient(135deg, rgba(255, 239, 214, 0.94), rgba(255, 252, 247, 0.92)),
+        var(--card);
+      box-shadow: var(--shadow);
+    }
+
+    .hero::before,
+    .hero::after {
+      content: "";
+      position: absolute;
+      border-radius: 50%;
+      pointer-events: none;
+    }
+
+    .hero::before {
+      width: 360px;
+      height: 360px;
+      top: -160px;
+      right: -140px;
+      background: radial-gradient(circle, rgba(216, 111, 45, 0.22), transparent 72%);
+      animation: pulseGlow 10s ease-in-out infinite;
+    }
+
+    .hero::after {
+      width: 300px;
+      height: 300px;
+      bottom: -160px;
+      left: -120px;
+      background: radial-gradient(circle, rgba(33, 92, 80, 0.18), transparent 72%);
+      animation: pulseGlow 12s ease-in-out infinite reverse;
+    }
+
+    .hero-inner {
+      display: grid;
+      grid-template-columns: 1.12fr 0.88fr;
+      gap: 22px;
+      padding: 38px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.72);
+      color: var(--accent-strong);
+      font-size: 0.9rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    h1,
+    h2,
+    h3 {
+      font-family: Georgia, "Times New Roman", serif;
+      letter-spacing: 0.02em;
+    }
+
+    h1 {
+      margin: 16px 0 14px;
+      font-size: clamp(1.15rem, 2.5vw, 2.25rem);
+      line-height: 0.95;
+    }
+
+    .hero-copy p {
+      margin: 0 0 16px;
+      max-width: 58ch;
+      color: var(--muted);
+      font-size: 1.04rem;
+    }
+
+    .hero-actions,
+    .section-nav,
+    .utility-row,
+    .chip-row,
+    .featured-grid,
+    .stats-grid,
+    .overview-grid,
+    .footer-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .button,
+    .chip,
+    .section-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 12px 18px;
+      border-radius: 999px;
+      font-weight: 700;
+      transition: transform 180ms ease, background 180ms ease, border-color 180ms ease;
+    }
+
+    .button:hover,
+    .button:focus-visible,
+    .chip:hover,
+    .chip:focus-visible,
+    .section-link:hover,
+    .section-link:focus-visible,
+    .link-card:hover,
+    .link-card:focus-visible,
+    .featured-card:hover,
+    .featured-card:focus-visible,
+    .overview-card:hover,
+    .overview-card:focus-visible {
+      transform: translateY(-3px);
+      outline: none;
+    }
+
+    .button.primary {
+      color: #fff9f4;
+      background: linear-gradient(135deg, var(--accent), #ef9950);
+      box-shadow: 0 16px 30px rgba(184, 77, 22, 0.24);
+    }
+
+    .button.secondary,
+    .section-link,
+    .chip,
+    .utility-button {
+      color: var(--text);
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(111, 88, 72, 0.16);
+    }
+
+    .utility-button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 10px 16px;
+      border-radius: 999px;
+      font: inherit;
+      font-weight: 700;
+      cursor: pointer;
+      transition: transform 180ms ease, background 180ms ease, border-color 180ms ease;
+    }
+
+    .hero-panel {
+      display: grid;
+      gap: 16px;
+    }
+
+    .hero-ticker-row {
+      padding: 0 38px 30px;
+    }
+
+    .music-player {
+      padding: 14px 16px;
+      border-radius: 20px;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(111, 88, 72, 0.14);
+      box-shadow: 0 14px 34px rgba(90, 56, 28, 0.08);
+    }
+
+    .music-player-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+
+    .music-player-title {
+      display: block;
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--green);
+    }
+
+    .music-player-note {
+      display: block;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .music-player-name {
+      margin: 0 0 10px;
+      color: var(--text);
+      font-size: 0.96rem;
+      font-weight: 700;
+      word-break: break-word;
+    }
+
+    .music-player audio {
+      width: 100%;
+      display: block;
+    }
+
+    .panel-box,
+    .featured-card,
+    .overview-card,
+    .search-card,
+    .catalog-section,
+    .footer-panel {
+      background: var(--bg-soft);
+      border: 1px solid rgba(255, 255, 255, 0.82);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(6px);
+    }
+
+    .panel-box {
+      padding: 22px;
+      background: linear-gradient(180deg, rgba(33, 92, 80, 0.95), rgba(28, 61, 53, 0.98));
+      color: #f6f2eb;
+    }
+
+    .panel-box p,
+    .panel-box li {
+      color: rgba(246, 242, 235, 0.82);
+    }
+
+    .panel-box ul {
+      margin: 12px 0 0;
+      padding-left: 18px;
+    }
+
+    .hero-video-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 14px;
+      margin-top: 14px;
+    }
+
+    .hero-video-card {
+      position: relative;
+      padding-bottom: 56.25%;
+      height: 0;
+      overflow: hidden;
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.08);
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.28);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .hero-video-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 14px 30px rgba(0, 0, 0, 0.36);
+    }
+
+    .hero-video-card iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+
+    .hero-video-note {
+      margin-top: 12px;
+      color: rgba(246, 242, 235, 0.78);
+      font-size: 0.95rem;
+      text-align: center;
+    }
+
+    .hero-banner-wrap {
+      margin-top: 10px;
+      text-align: center;
+    }
+
+    .hero-banner-link {
+      display: block;
+    }
+
+    .hero-banner-image {
+      width: 100%;
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 0 auto;
+      border-radius: 14px;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.28);
+      opacity: 0;
+      transition: opacity 0.6s ease;
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    .hero-banner-image.visible {
+      opacity: 1;
+    }
+
+    .hero-banner-note {
+      margin-top: 12px;
+      color: rgba(246, 242, 235, 0.8);
+      font-size: 0.95rem;
+      text-align: center;
+    }
+
+    .stats-grid {
+      margin-top: 18px;
+    }
+
+    .stats-panel {
+      display: grid;
+      gap: 16px;
+      padding: 18px 20px 20px;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(111, 88, 72, 0.14);
+      border-radius: 22px;
+      box-shadow: 0 14px 34px rgba(90, 56, 28, 0.08);
+    }
+
+    .stats-summary {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .stats-item {
+      min-width: 0;
+    }
+
+    .stats-item strong {
+      display: block;
+      font-size: 1.65rem;
+      line-height: 1;
+      margin-bottom: 6px;
+      color: var(--green);
+    }
+
+    .stats-item span {
+      display: block;
+      color: var(--muted);
+      font-size: 0.95rem;
+      line-height: 1.35;
+    }
+
+    .stats-gallery {
+      padding: 18px;
+      border-radius: 20px;
+      background:
+        radial-gradient(circle at top right, rgba(255, 196, 124, 0.18), transparent 28%),
+        linear-gradient(135deg, rgba(255, 253, 248, 0.96), rgba(255, 245, 232, 0.9));
+      border: 1px solid rgba(216, 111, 45, 0.14);
+    }
+
+    .stats-gallery-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 16px;
+    }
+
+    .stats-gallery-head strong {
+      display: block;
+      margin-bottom: 4px;
+      font-size: 1.08rem;
+      color: var(--green);
+    }
+
+    .stats-gallery-head span {
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+
+    .gallery-refresh {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 10px 16px;
+      border: 1px solid rgba(216, 111, 45, 0.2);
+      border-radius: 999px;
+      background: rgba(255, 247, 236, 0.95);
+      color: var(--accent-strong);
+      font: inherit;
+      font-weight: 700;
+      cursor: pointer;
+      transition: transform 180ms ease, background 180ms ease, border-color 180ms ease;
+    }
+
+    .gallery-refresh:hover,
+    .gallery-refresh:focus-visible {
+      transform: translateY(-3px);
+      background: rgba(255, 238, 218, 0.98);
+      border-color: rgba(216, 111, 45, 0.34);
+      outline: none;
+    }
+
+    .stats-gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .fun-card {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+      min-height: 152px;
+      padding: 18px;
+      border-radius: 18px;
+      border: 1px solid rgba(255, 255, 255, 0.8);
+      color: var(--text);
+      box-shadow: 0 16px 30px rgba(90, 56, 28, 0.08);
+      overflow: hidden;
+      transition: transform 180ms ease, box-shadow 180ms ease;
+    }
+
+    .fun-card::before {
+      content: "";
+      position: absolute;
+      inset: auto -26px -42px auto;
+      width: 110px;
+      height: 110px;
+      border-radius: 50%;
+      opacity: 0.42;
+      pointer-events: none;
+      background: radial-gradient(circle, rgba(255, 255, 255, 0.9), transparent 68%);
+    }
+
+    .fun-card:hover,
+    .fun-card:focus-visible {
+      transform: translateY(-4px);
+      box-shadow: 0 22px 42px rgba(90, 56, 28, 0.12);
+      outline: none;
+    }
+
+    .fun-card:nth-child(1) {
+      grid-column: span 2;
+      min-height: 188px;
+    }
+
+    .fun-card:nth-child(1) .fun-card-title {
+      font-size: 1.34rem;
+    }
+
+    .fun-card.sun {
+      background: linear-gradient(135deg, rgba(255, 235, 205, 0.98), rgba(255, 250, 240, 0.92));
+    }
+
+    .fun-card.mint {
+      background: linear-gradient(135deg, rgba(225, 244, 236, 0.98), rgba(245, 255, 249, 0.92));
+    }
+
+    .fun-card.peach {
+      background: linear-gradient(135deg, rgba(255, 234, 219, 0.98), rgba(255, 248, 241, 0.92));
+    }
+
+    .fun-card.sky {
+      background: linear-gradient(135deg, rgba(231, 241, 255, 0.98), rgba(248, 252, 255, 0.92));
+    }
+
+    .fun-card.rose {
+      background: linear-gradient(135deg, rgba(253, 232, 239, 0.98), rgba(255, 248, 250, 0.92));
+    }
+
+    .fun-card.sand {
+      background: linear-gradient(135deg, rgba(247, 238, 219, 0.98), rgba(255, 251, 242, 0.92));
+    }
+
+    .fun-card-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      width: fit-content;
+      max-width: 100%;
+      padding: 8px 11px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.7);
+      color: #5e4737;
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .fun-card-title {
+      display: block;
+      font-size: 1.08rem;
+      line-height: 1.2;
+      color: var(--text);
+    }
+
+    .fun-card-path {
+      display: block;
+      color: var(--muted);
+      font-size: 0.88rem;
+      word-break: break-word;
+    }
+
+    .fun-card-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--accent-strong);
+      font-size: 0.92rem;
+      font-weight: 700;
+    }
+
+    .ticker {
+      margin-top: 16px;
+      position: relative;
+      width: calc(100vw - 32px);
+      max-width: calc(100vw - 32px);
+      margin-left: calc(50% - 50vw + 16px);
+      margin-right: calc(50% - 50vw + 16px);
+      border-radius: 999px;
+      overflow: hidden;
+      border: 1px solid rgba(111, 88, 72, 0.16);
+      background: rgba(255, 255, 255, 0.68);
+    }
+
+    .ticker::before,
+    .ticker::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      width: 54px;
+      z-index: 2;
+      pointer-events: none;
+    }
+
+    .ticker::before {
+      left: 0;
+      border-radius: 999px 0 0 999px;
+      background: linear-gradient(to right, rgba(255, 251, 244, 0.98), rgba(255, 251, 244, 0));
+    }
+
+    .ticker::after {
+      right: 0;
+      border-radius: 0 999px 999px 0;
+      background: linear-gradient(to left, rgba(255, 251, 244, 0.98), rgba(255, 251, 244, 0));
+    }
+
+    .ticker-track {
+      display: flex;
+      align-items: center;
+      gap: 0;
+      width: max-content;
+      padding: 12px 34px;
+      min-width: max-content;
+      animation: tickerMove 68s linear infinite;
+      white-space: nowrap;
+      will-change: transform;
+    }
+
+    .ticker-segment {
+      display: inline-flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .ticker-label {
+      display: inline-flex;
+      align-items: center;
+      color: #5c493d;
+      font-weight: 700;
+    }
+
+    .ticker-track .ticker-label::after {
+      content: none;
+    }
+
+    .ticker-track .ticker-label + .ticker-label::before {
+      content: "•";
+      margin-right: 20px;
+      color: rgba(92, 73, 61, 0.35);
+    }
+
+    .ticker-track span::after {
+      content: "•";
+      color: rgba(92, 73, 61, 0.35);
+    }
+
+    section.block {
+      margin-top: 24px;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+
+    .section-head h2 {
+      margin: 0;
+      font-size: clamp(1.7rem, 3.3vw, 2.5rem);
+    }
+
+    .section-head p {
+      margin: 0;
+      max-width: 58ch;
+      color: var(--muted);
+    }
+
+    .featured-grid,
+    .overview-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .featured-card,
+    .overview-card {
+      padding: 22px;
+      min-height: 100%;
+    }
+
+    .news-grid,
+    .top-links-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .news-card,
+    .top-link-card {
+      padding: 22px;
+      min-height: 100%;
+      background: var(--bg-soft);
+      border: 1px solid rgba(255, 255, 255, 0.82);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(6px);
+      transition: transform 180ms ease, box-shadow 180ms ease;
+    }
+
+    .news-card:hover,
+    .top-link-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 24px 50px rgba(53, 31, 15, 0.14);
+    }
+
+    #nouveautes {
+      padding: 26px;
+      border-radius: 28px;
+      background:
+        radial-gradient(circle at top right, rgba(255, 198, 120, 0.24), transparent 28%),
+        radial-gradient(circle at bottom left, rgba(224, 104, 39, 0.12), transparent 32%),
+        linear-gradient(135deg, rgba(255, 244, 226, 0.88), rgba(255, 250, 242, 0.96));
+      border: 1px solid rgba(224, 135, 58, 0.18);
+      box-shadow: 0 24px 60px rgba(88, 49, 19, 0.1);
+    }
+
+    #nouveautes .section-head h2 {
+      color: #b84d16;
+    }
+
+    #nouveautes .section-head p {
+      color: #8a623f;
+    }
+
+    #nouveautes .news-card {
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.95), rgba(255, 244, 230, 0.96));
+      border: 1px solid rgba(216, 111, 45, 0.22);
+      box-shadow: 0 20px 44px rgba(180, 90, 24, 0.12);
+    }
+
+    #nouveautes .news-card:nth-child(3n + 1) {
+      background: linear-gradient(135deg, rgba(255, 247, 231, 0.98), rgba(255, 235, 210, 0.94));
+    }
+
+    #nouveautes .news-card:nth-child(3n + 2) {
+      background: linear-gradient(135deg, rgba(255, 240, 221, 0.98), rgba(255, 250, 241, 0.94));
+    }
+
+    #nouveautes .news-card:nth-child(3n) {
+      background: linear-gradient(135deg, rgba(255, 250, 240, 0.98), rgba(255, 228, 196, 0.92));
+    }
+
+    #nouveautes .label {
+      background: rgba(216, 111, 45, 0.16);
+      color: #b84d16;
+    }
+
+    .news-card h3,
+    .top-link-card h3 {
+      margin: 0 0 10px;
+      font-size: 1.18rem;
+    }
+
+    .news-card p,
+    .top-link-card p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .label {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 12px;
+      padding: 7px 10px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      background: var(--accent-soft);
+      color: var(--accent-strong);
+    }
+
+    .featured-card h3,
+    .overview-card h3,
+    .catalog-section h3,
+    .footer-panel h3 {
+      margin: 0 0 10px;
+      font-size: 1.28rem;
+    }
+
+    .featured-card p,
+    .overview-card p,
+    .catalog-section p,
+    .footer-panel p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    section[id],
+    [id^="section-"] {
+      scroll-margin-top: 90px;
+    }
+
+    .small-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .small-links a {
+      padding: 9px 12px;
+      border-radius: 12px;
+      background: rgba(255, 241, 220, 0.82);
+      border: 1px solid rgba(216, 111, 45, 0.14);
+      color: #5b4332;
+      font-size: 0.94rem;
+    }
+
+    .search-card {
+      padding: 18px;
+    }
+
+    .search-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+    }
+
+    .search-input {
+      flex: 1 1 340px;
+      min-height: 54px;
+      padding: 12px 18px;
+      border-radius: 999px;
+      border: 1px solid rgba(111, 88, 72, 0.18);
+      background: #fffdfa;
+      font: inherit;
+      color: var(--text);
+    }
+
+    .search-input:focus {
+      outline: 2px solid rgba(216, 111, 45, 0.22);
+      border-color: rgba(216, 111, 45, 0.5);
+    }
+
+    .chip-row {
+      margin-top: 14px;
+    }
+
+    .chip.active {
+      background: rgba(255, 234, 206, 0.96);
+      border-color: rgba(216, 111, 45, 0.42);
+    }
+
+    .search-note {
+      margin-top: 12px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .catalog-wrap {
+      display: grid;
+      gap: 18px;
+      margin-top: 18px;
+    }
+
+    .catalog-section {
+      padding: 22px;
+    }
+
+    .catalog-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 14px;
+    }
+
+    .count-pill {
+      padding: 8px 12px;
+      border-radius: 999px;
+      background: var(--green-soft);
+      color: var(--green);
+      font-size: 0.9rem;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .link-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .link-card {
+      display: block;
+      padding: 14px 14px 13px;
+      border-radius: 16px;
+      background: rgba(255, 255, 255, 0.78);
+      border: 1px solid rgba(111, 88, 72, 0.14);
+      transition: transform 180ms ease, box-shadow 180ms ease, background 180ms ease;
+    }
+
+    .link-card strong {
+      display: block;
+      margin-bottom: 6px;
+      font-size: 0.99rem;
+      color: var(--text);
+    }
+
+    .link-card span {
+      display: block;
+      color: var(--muted);
+      font-size: 0.84rem;
+      word-break: break-word;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+      margin-top: 24px;
+      padding-bottom: 22px;
+    }
+
+    .footer-panel {
+      padding: 22px;
+    }
+
+    .footer-panel .small-links {
+      margin-top: 12px;
+    }
+
+    .reveal {
+      opacity: 1;
+      transform: translateY(0);
+      transition: opacity 650ms ease, transform 650ms ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    @keyframes floatBlob {
+      0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
+      50% { transform: translate3d(16px, -18px, 0) scale(1.06); }
+    }
+
+    @keyframes pulseGlow {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.08); opacity: 0.72; }
+    }
+
+    @keyframes tickerMove {
+      from { transform: translateX(0); }
+      to { transform: translateX(-50%); }
+    }
+
+    @keyframes spinLoader {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    @media (max-width: 1080px) {
+      .hero-inner,
+      .featured-grid,
+      .news-grid,
+      .stats-gallery-grid,
+      .overview-grid,
+      .top-links-grid,
+      .footer-grid,
+      .link-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .hero-inner {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 760px) {
+      .shell {
+        width: min(var(--max), calc(100% - 18px));
+      }
+
+      .hero-inner,
+      .featured-grid,
+      .news-grid,
+      .stats-gallery-grid,
+      .overview-grid,
+      .top-links-grid,
+      .footer-grid,
+      .link-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-inner,
+      .catalog-section,
+      .featured-card,
+      .overview-card,
+      .footer-panel,
+      .search-card {
+        padding-left: 18px;
+        padding-right: 18px;
+      }
+
+      .hero-ticker-row {
+        padding: 0 18px 18px;
+      }
+
+      .search-input,
+      .button,
+      .section-link {
+        width: 100%;
+      }
+
+      .stats-summary {
+        grid-template-columns: 1fr;
+      }
+
+      .stats-gallery-head {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      .fun-card:nth-child(1) {
+        grid-column: span 1;
+        min-height: 152px;
+      }
+
+      .ticker {
+        width: 100%;
+        margin-left: 0;
+        margin-right: 0;
+      }
+
+      .catalog-top,
+      .section-head {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="loader-overlay" id="loaderOverlay" aria-live="polite">
+    <div class="loader-card">
+      <div class="loader-spinner"></div>
+      <h2>Chargement du catalogue...</h2>
+      <p id="loaderMessage">Preparation des categories, des liens et de la recherche locale.</p>
+      <div class="loader-error hidden" id="loaderError">
+        Le fichier <strong>index_links.js</strong> semble absent ou ne se charge pas.
+        Place-le dans le meme dossier que <strong>index.html</strong>.
+      </div>
+    </div>
+  </div>
+
+  <div class="page-aura a"></div>
+  <div class="page-aura b"></div>
+  <div class="page-aura c"></div>
+
+  <nav class="social-menu">
+    <ul>
+      <li><a href="https://fr.pinterest.com/pascal509/mes-tableaux-tous-genre/" target="_blank" rel="noopener">Pinterest</a></li>
+      <li><a href="https://www.flickr.com/photos/delfossepascal" target="_blank" rel="noopener">Flickr</a></li>
+      <li><a href="https://www.tumblr.com/lestoilesdepascal" target="_blank" rel="noopener">Tumblr</a></li>
+      <li><a href="https://x.com/PascalDelfossee" target="_blank" rel="noopener">X</a></li>
+      <li><a href="https://www.youtube.com/c/DelfossePascal" target="_blank" rel="noopener">YouTube</a></li>
+    </ul>
+  </nav>
+
+  <header></header>
+
+  <div class="page-content shell loading" id="pageContent">
+    <section class="hero reveal">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <div class="eyebrow">Tout est gratuit • sans serveur • navigation plus claire</div>
+          <h1>Ressources Gratuites Pour Webmasters</h1>
+          <p>
+            Je mets a votre disposition une collection unique de plus d'un million de fichiers precieux et rares, entierement gratuits. Trouvez des ressources de qualite professionnelle pour donner vie a tous vos projets.
+          </p>
+          <p>
+            Images et arts : arriere-plans HD, PNG, illustrations, alphabets scintillants (glitters), icones. Musique et audio : chansons, bandes-son, effets sonores. Videos et montage : clips, sequences de transition pro, effets visuels.
+          </p>
+          <p>
+            Liberez votre creativite : plus d'1 million de ressources gratuites. J'ai constitue une immense bibliotheque numerique regroupant plus d'un million de fichiers divers et soigneusement selectionnes, tous entierement gratuits.
+          </p>
+          <p>
+            Bien plus qu'une simple collection, c'est un patrimoine commun dedie a l'innovation et a la creation sans barrieres. Graphisme et images : JPG, PNG, GIF, Ect... haute definition, arriere-plans, illustrations uniques, alphabets scintillants (glitters), packs d'icones. Univers sonore : chansons, instrumentaux, jingles et effets sonores pour videos et podcasts. Video et montage professionnel : clips, sequences de transition professionnelles, effets visuels de haute qualite.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#annuaire">Ouvrir l'annuaire complet</a>
+            <a class="button secondary" href="#top-du-site">Voir le top du site</a>
+          </div>
+          <div class="section-nav">
+            <a class="section-link" href="#nouveautes">Nouveautes</a>
+            <a class="section-link" href="#top-du-site">Top du site</a>
+            <a class="section-link" href="#annuaire">Recherche rapide</a>
+            <a class="section-link" href="#apropos">A propos</a>
+          </div>
+          <div class="utility-row">
+            <button class="utility-button" id="themeToggle" type="button">Mode sombre</button>
+            <button class="utility-button" id="randomMusicButton" type="button">Piano au hasard</button>
+          </div>
+          <div class="music-player hidden" id="musicPlayer">
+            <div class="music-player-head">
+              <div>
+                <span class="music-player-title">Piano Les Toiles De Pascal</span>
+                <span class="music-player-note">Lecture aleatoire depuis ton dossier piano.</span>
+              </div>
+            </div>
+            <p class="music-player-name" id="musicTrackName">Aucun morceau lance pour le moment.</p>
+            <audio id="musicAudio" controls preload="none"></audio>
+          </div>
+          </div>
+
+          <div class="stats-grid">
+            <div class="stats-panel">
+              <div class="stats-summary">
+                <div class="stats-item">
+                  <strong id="stat-links">0</strong>
+                  <span>liens de contenu repris</span>
+                </div>
+                <div class="stats-item">
+                  <strong id="stat-cats">0</strong>
+                  <span>grandes familles</span>
+                </div>
+                <div class="stats-item">
+                  <strong id="stat-visible">0</strong>
+                  <span>liens visibles</span>
+                </div>
+              </div>
+              <div class="stats-gallery">
+                <div class="stats-gallery-head">
+                  <div>
+                    <strong>Galerie surprise</strong>
+                    <span>Des trouvailles aleatoires pour explorer ton site autrement.</span>
+                  </div>
+                  <button class="gallery-refresh" id="galleryRefresh" type="button">Autre surprise</button>
+                </div>
+                <div class="stats-gallery-grid" id="statsGallery"></div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <aside class="hero-panel">
+          <div class="panel-box">
+            <h2>Ce que cette version apporte</h2>
+            <div class="hero-video-grid" id="heroVideoGrid">
+              <div class="hero-video-card">
+                <iframe src="https://www.youtube.com/embed/fD_XRjn1rrA?si=85DtB7FrQ7CYYd2X" allowfullscreen></iframe>
+              </div>
+              <div class="hero-video-card">
+                <iframe src="https://www.youtube.com/embed/MmeAc7IAHfE?si=p9ngZIzlAUdNR8NN" allowfullscreen></iframe>
+              </div>
+            </div>
+            <p class="hero-video-note">Deux videos fixes et une troisieme video choisie aleatoirement comme dans ton autre page.</p>
+          </div>
+          <div class="panel-box">
+            <div class="hero-banner-wrap" id="heroBannerPascal">
+              <a class="hero-banner-link" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/index.html" target="_blank" rel="noopener">
+                <img id="heroBannerImage" class="hero-banner-image" src="" alt="Les Bannieres de Pascal">
+              </a>
+            </div>
+          </div>
+        </aside>
+      </div>
+      <div class="hero-ticker-row">
+        <div class="ticker" aria-hidden="true">
+          <div class="ticker-track" id="tickerTrack"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block reveal" id="nouveautes">
+      <div class="section-head">
+        <div>
+          <h2>Nouveautes</h2>
+          <p>Une selection recente et attractive pour montrer tout de suite ce qu'il y a de fort et de vivant sur ton site.</p>
+        </div>
+      </div>
+      <div class="news-grid" id="newsGrid"></div>
+    </section>
+
+    <section class="block reveal" id="top-du-site">
+      <div class="section-head">
+        <div>
+          <h2>Top du site</h2>
+          <p>Les pages les plus utiles et les plus impressionnantes a montrer en priorite a tes visiteurs.</p>
+        </div>
+      </div>
+      <div class="top-links-grid" id="topLinksGrid"></div>
+    </section>
+
+    <section class="block reveal" id="categories">
+      <div class="section-head">
+        <div>
+          <h2>Vue par categories</h2>
+          <p>Les familles ci-dessous sont generees a partir de tous tes liens. Cela rend le site plus lisible sans perdre ta richesse de contenu.</p>
+        </div>
+      </div>
+      <div class="overview-grid" id="overviewGrid"></div>
+    </section>
+
+    <section class="block reveal" id="annuaire">
+      <div class="section-head">
+        <div>
+          <h2>Annuaire complet du site</h2>
+          <p>Recherche un mot comme <em>textures</em>, <em>musique</em>, <em>png</em>, <em>wallpaper</em> ou <em>video</em>. Tout se filtre en local.</p>
+        </div>
+      </div>
+      <div class="search-card">
+        <div class="search-row">
+          <input id="searchInput" class="search-input" type="search" placeholder="Rechercher une page, une categorie ou un mot-cle..." aria-label="Recherche dans le catalogue">
+        </div>
+        <div class="chip-row" id="filterChips"></div>
+        <div class="search-note" id="searchStatus">Chargement du catalogue...</div>
+      </div>
+      <div class="catalog-wrap" id="catalogSections"></div>
+    </section>
+
+    <section class="block reveal" id="apropos">
+      <div class="footer-grid">
+        <article class="footer-panel">
+          <h3>Pourquoi ce format est utile</h3>
+          <p>
+            Tu gardes un site statique, leger et gratuit, mais l'accueil devient plus vivant et surtout beaucoup
+            plus pratique pour retrouver un contenu precis.
+          </p>
+        </article>
+        <article class="footer-panel">
+          <h3>Ce que tu peux encore ajouter plus tard</h3>
+          <div class="small-links">
+            <a href="Force_Du_Mot_De_Passe/Indicateur_de_force_du_mot_de_passe.html">Outils JS</a>
+            <a href="609_Templates_Gratuit_Html/index.html">Templates HTML</a>
+            <a href="La_Musique_Libre/index.html">Musique libre</a>
+          </div>
+        </article>
+        <article class="footer-panel">
+          <h3>Conseil pratique</h3>
+          <p>
+            Garde aussi <strong>index_links.js</strong> a cote de <strong>index.html</strong>,
+            sinon l'annuaire complet ne pourra pas s'afficher.
+          </p>
+        </article>
+      </div>
+    </section>
+  </div>
+
+  <script src="index_links.js"></script>
+  <script>
+    const newsPaths = [
+      "6000_Stickers_News_A/index.html",
+      "6000_Stickers_News_B/index.html",
+      "6000_Stickers_News_C/index.html",
+      "6000_Texture_Pastel/index.html",
+      "Musique_Finale_2026/index.html",
+      "HTML_45_Template_De_Qualiter/zip.html"
+    ];
+
+    const topSitePaths = [
+      "609_Templates_Gratuit_Html/index.html",
+      "La_Musique_Libre/index.html",
+      "209_Textures/index.html",
+      "1085_Fond_HD/index.html",
+      "2129_Icones/index.html",
+      "725_Transition_video_mp4/index.html"
+    ];
+
+    const categoryOrder = [
+      "Textures et fonds",
+      "Webmaster et HTML",
+      "Audio et musique",
+      "Videos et transitions",
+      "Avatars, emojis et stickers",
+      "Icones et interfaces",
+      "Galeries et wallpapers",
+      "Images et PNG",
+      "Reseaux et pages diverses"
+    ];
+
+    const heroVideoUrls = [
+      "https://www.youtube.com/embed/v-EIwBFjatw?si=zc0D8Di-P0kBg2VJ",
+      "https://www.youtube.com/embed/SjwC229iOZ8?si=GYL0brUEDxLt5cfX",
+      "https://www.youtube.com/embed/fD_XRjn1rrA?si=rTKAZnKAcoY1oato",
+      "https://www.youtube.com/embed/SjwC229iOZ8?si=UWrIjNJR3rvhb9Sx",
+      "https://www.youtube.com/embed/v-EIwBFjatw?si=W1yuCvsL1rUYAv6w",
+      "https://www.youtube.com/embed/SanxBdyFiP4?si=Rl5sBht_ff28qlJ-",
+      "https://www.youtube.com/embed/pejGwxKOPs0?si=tyfep7xrR68eg0ip",
+      "https://www.youtube.com/embed/y8N_Qfwiz2s?si=QZ1BI8a0eBGRs6WL",
+      "https://www.youtube.com/embed/v-EIwBFjatw?si=uWNoYlP5M7KesCXc",
+      "https://www.youtube.com/embed/b_Ft7gxZtEg?si=eTFhGp1vsK8WqUWE",
+      "https://www.youtube.com/embed/SjwC229iOZ8?si=tfnUPpAZGAdgLrbE",
+      "https://www.youtube.com/embed/EiBVUosmPuY?si=R1e5tCiwJg-u2Mp_",
+      "https://www.youtube.com/embed/vQ4Vrj0t1WI?si=lAmwwaW0Y-EPtfA9",
+      "https://www.youtube.com/embed/f2IzLA6nI8w?si=SUWSGUVqaqZB2Mnw",
+      "https://www.youtube.com/embed/ouVdrfiogDI?si=i6xU14P7LLt8cns9",
+      "https://www.youtube.com/embed/n0f9vgHotrA?si=13-c17YlqLioavPQ",
+      "https://www.youtube.com/embed/JteUqG4cncg?si=sr_bIlbrfiFcHOxg",
+      "https://www.youtube.com/embed/wpP7-jZHExo?si=wNb741DPgqaFHzKh",
+      "https://www.youtube.com/embed/ZGr64OllvU0?si=hTaV8ivd1AcFiDtR",
+      "https://www.youtube.com/embed/qsR296uHkbY?si=VgT_qfTdNwY9rj6y",
+      "https://www.youtube.com/embed/P4mmVVgP0Yo?si=6LDAFm3z2_F53u2Y",
+      "https://www.youtube.com/embed/kI3s1PaMfOc?si=LSS2rja3YGGOV5ad",
+      "https://www.youtube.com/embed/uemGnVbapkg?si=y_YQ_Fh07trP2h2F",
+      "https://www.youtube.com/embed/zTsjMeKxohs?si=bOAJtRZYC8ro38Oo",
+      "https://www.youtube.com/embed/iXNfvtqId44?si=wdrsJmsZ2wBqMyvV",
+      "https://www.youtube.com/embed/cJlNNVNLYFo?si=REJBt8dJkgOpkzbw",
+      "https://www.youtube.com/embed/-U8Jjdwjivo?si=9T-FNWbSp87qKaHa",
+      "https://www.youtube.com/embed/hFccEngGlx8?si=DN9HDu6xcoDLzbzW",
+      "https://www.youtube.com/embed/H7DbgjkvXzc?si=uFHBR_HcofdyeU4W",
+      "https://www.youtube.com/embed/MHhSJ414gMw?si=AcFulzO2h6Ehcy9Q",
+      "https://www.youtube.com/embed/4DQDsx-0Sa0?si=TxfYKUTuDnbSWoht",
+      "https://www.youtube.com/embed/VHh8OivNzQo?si=0tyIF0QOwJaggXR5",
+      "https://www.youtube.com/embed/vFc3GzLKrm0?si=vI6Q4oxqS_-AIKVD",
+      "https://www.youtube.com/embed/87-ETt7IXtQ?si=ujfWu3nqob24K_mr",
+      "https://www.youtube.com/embed/LL6-TPqC2RQ?si=m4RHrrriWa5hzB8T",
+      "https://www.youtube.com/embed/DjuXXi3Piac?si=z23L6nbBue56Eoa8",
+      "https://www.youtube.com/embed/zva_pZf3zYk?si=pEQWOIDOVfBc7mBK",
+      "https://www.youtube.com/embed/QrPjJBn82Co?si=LPlQndubQJxBrti8",
+      "https://www.youtube.com/embed/VXmJsH-U6R4?si=9xZFeX08nyFypkKJ"
+    ];
+
+    const pascalBannerImages = Array.from({ length: 66 }, (_, index) => {
+      return String(index).padStart(2, "0") + "_Les_Bannieres_De_Pascal.png";
+    });
+
+    const loaderOverlay = document.getElementById("loaderOverlay");
+    const loaderMessage = document.getElementById("loaderMessage");
+    const loaderError = document.getElementById("loaderError");
+    const pageContent = document.getElementById("pageContent");
+    const links = Array.isArray(window.siteLinks) ? window.siteLinks.slice() : [];
+    const searchInput = document.getElementById("searchInput");
+    const filterChips = document.getElementById("filterChips");
+    const searchStatus = document.getElementById("searchStatus");
+    const newsGrid = document.getElementById("newsGrid");
+    const overviewGrid = document.getElementById("overviewGrid");
+    const topLinksGrid = document.getElementById("topLinksGrid");
+    const catalogSections = document.getElementById("catalogSections");
+    const tickerTrack = document.getElementById("tickerTrack");
+    const statsGallery = document.getElementById("statsGallery");
+    const galleryRefresh = document.getElementById("galleryRefresh");
+    const themeToggle = document.getElementById("themeToggle");
+    const randomMusicButton = document.getElementById("randomMusicButton");
+    const musicPlayer = document.getElementById("musicPlayer");
+    const musicTrackName = document.getElementById("musicTrackName");
+    const musicAudio = document.getElementById("musicAudio");
+    const statLinks = document.getElementById("stat-links");
+    const statCats = document.getElementById("stat-cats");
+    const statVisible = document.getElementById("stat-visible");
+    let activeFilter = "Toutes";
+    let observer;
+
+    const pianoBasePath = "https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Piano_Les_Toiles_De_Pascal_Mp3/Piano_Les_Toiles_De_Pascal_Mp3/010_Piano_les_toiles_de_pascal/";
+    const pianoTracks = [
+      "Piano_les_toiles_de_pascal%20%281%29.mp3",
+      "Piano_les_toiles_de_pascal%20%282%29.mp3",
+      "Piano_les_toiles_de_pascal%20%283%29.mp3",
+      "Piano_les_toiles_de_pascal%20%284%29.mp3",
+      "Piano_les_toiles_de_pascal%20%285%29.mp3",
+      "Piano_les_toiles_de_pascal%20%286%29.mp3",
+      "Piano_les_toiles_de_pascal%20%287%29.mp3",
+      "Piano_les_toiles_de_pascal%20%288%29.mp3",
+      "Piano_les_toiles_de_pascal%20%289%29.mp3",
+      "Piano_les_toiles_de_pascal%20%2810%29.mp3"
+    ];
+
+    function isExternal(href) {
+      return /^https?:\/\//i.test(href);
+    }
+
+    function urlFor(href) {
+      return isExternal(href) ? href : href;
+    }
+
+    function pathLabel(href) {
+      if (isExternal(href)) {
+        return href.replace(/^https?:\/\//i, "");
+      }
+      return href;
+    }
+
+    function getCategory(item) {
+      const hay = (item.text + " " + item.href).toLowerCase();
+
+      if (/pinterest|flickr|tumblr|youtube|x\.com|accueil original/.test(hay)) {
+        return "Reseaux et pages diverses";
+      }
+      if (/music|musique|audio|bruitage|sound|mp3|ogg|m4a|midi|mod|opus|flac|aac|sonnerie|piano/.test(hay)) {
+        return "Audio et musique";
+      }
+      if (/video|transition|mp4|artistique|videos/.test(hay)) {
+        return "Videos et transitions";
+      }
+      if (/template|html|menu|preloader|favicon|webmaster|forum|bouton|banniere|separateur|fleche|lettrage|font awesome|police|fonts|curseur|interface/.test(hay)) {
+        return "Webmaster et HTML";
+      }
+      if (/texture|fond|wallpaper|background|hd|pastel|paper|wood|rock|plastre|vitrail|macro|sunset|nebula|landscape/.test(hay)) {
+        return "Textures et fonds";
+      }
+      if (/avatar|emoji|emoticone|smiley|sticker|autocollant|doll|dollz|blinkies/.test(hay)) {
+        return "Avatars, emojis et stickers";
+      }
+      if (/icone|icon|svg|ico|symbols|symboles|signes/.test(hay)) {
+        return "Icones et interfaces";
+      }
+      if (/galerie|gallery|art|wallpapers|widescreen|planet|disney|alien|tattoo|space|macro/.test(hay)) {
+        return "Galeries et wallpapers";
+      }
+      if (/png|clipart|cliparts|cadre|illustration|3d|figurine|objet|personnage|animal|fleurs|nature|drapeau|mini png|jpg|gif/.test(hay)) {
+        return "Images et PNG";
+      }
+      return "Reseaux et pages diverses";
+    }
+
+    const normalizedLinks = links
+      .map((item) => ({
+        href: item.href,
+        text: item.text || item.href,
+        category: getCategory(item),
+        search: (item.text + " " + item.href + " " + getCategory(item)).toLowerCase()
+      }))
+      .sort((a, b) => a.text.localeCompare(b.text, "fr", { sensitivity: "base" }));
+
+    const grouped = new Map();
+    categoryOrder.forEach((name) => grouped.set(name, []));
+    normalizedLinks.forEach((item) => {
+      if (!grouped.has(item.category)) {
+        grouped.set(item.category, []);
+      }
+      grouped.get(item.category).push(item);
+    });
+
+    function animateNumber(element, target) {
+      const duration = 900;
+      const start = 0;
+      const startTime = performance.now();
+
+      function frame(now) {
+        const progress = Math.min((now - startTime) / duration, 1);
+        const value = Math.round(start + (target - start) * (1 - Math.pow(1 - progress, 3)));
+        element.textContent = value;
+        if (progress < 1) {
+          requestAnimationFrame(frame);
+        }
+      }
+
+      requestAnimationFrame(frame);
+    }
+
+    function buildNews() {
+      const newsItems = newsPaths
+        .map((path) => normalizedLinks.find((item) => item.href === path))
+        .filter(Boolean);
+
+      newsGrid.innerHTML = newsItems.map((item) => `
+        <a class="news-card reveal" href="${urlFor(item.href)}">
+          <span class="label">${item.category}</span>
+          <h3>${item.text}</h3>
+          <p>${pathLabel(item.href)}</p>
+        </a>
+      `).join("");
+    }
+
+    function buildTopSite() {
+      const topItems = topSitePaths
+        .map((path) => normalizedLinks.find((item) => item.href === path))
+        .filter(Boolean);
+
+      topLinksGrid.innerHTML = topItems.map((item) => `
+        <a class="top-link-card reveal" href="${urlFor(item.href)}">
+          <span class="label">${item.category}</span>
+          <h3>${item.text}</h3>
+          <p>${pathLabel(item.href)}</p>
+        </a>
+      `).join("");
+    }
+
+    function buildOverview() {
+      const entries = categoryOrder
+        .map((name) => ({ name, items: grouped.get(name) || [] }))
+        .filter((entry) => entry.items.length);
+
+      overviewGrid.innerHTML = entries.map((entry) => `
+        <a class="overview-card reveal" href="#section-${slugify(entry.name)}">
+          <span class="label">${entry.items.length} liens</span>
+          <h3>${entry.name}</h3>
+          <p>${entry.items.slice(0, 4).map((item) => item.text).join(" • ")}</p>
+        </a>
+      `).join("");
+    }
+
+    function buildChips() {
+      const entries = ["Toutes"].concat(categoryOrder.filter((name) => (grouped.get(name) || []).length));
+      filterChips.innerHTML = entries.map((name) => `
+        <button class="chip${name === "Toutes" ? " active" : ""}" type="button" data-filter="${name}">
+          ${name}
+        </button>
+      `).join("");
+
+      Array.from(filterChips.querySelectorAll(".chip")).forEach((chip) => {
+        chip.addEventListener("click", () => {
+          activeFilter = chip.dataset.filter;
+          Array.from(filterChips.querySelectorAll(".chip")).forEach((item) => {
+            item.classList.toggle("active", item === chip);
+          });
+          updateFilter();
+        });
+      });
+    }
+
+    function buildCatalog() {
+      const sections = categoryOrder
+        .map((name) => ({ name, items: grouped.get(name) || [] }))
+        .filter((entry) => entry.items.length)
+        .map((entry) => `
+          <section class="catalog-section reveal" id="section-${slugify(entry.name)}" data-category="${entry.name}">
+            <div class="catalog-top">
+              <div>
+                <h3>${entry.name}</h3>
+                <p>${entry.items[0] ? entry.items[0].text : ""}</p>
+              </div>
+              <span class="count-pill"><span class="count-value">${entry.items.length}</span> liens</span>
+            </div>
+            <div class="link-grid">
+              ${entry.items.map((item) => `
+                <a class="link-card" href="${urlFor(item.href)}" data-category="${item.category}" data-search="${escapeAttr(item.search)}"${isExternal(item.href) ? ' target="_blank" rel="noopener"' : ""}>
+                  <strong>${item.text}</strong>
+                  <span>${pathLabel(item.href)}</span>
+                </a>
+              `).join("")}
+            </div>
+          </section>
+        `);
+
+      catalogSections.innerHTML = sections.join("");
+    }
+
+    function buildTicker() {
+      const samples = normalizedLinks.slice(0, 42).map((item) => item.text);
+      const segment = samples.map((label) => `<span class="ticker-label">${label}</span>`).join("");
+      tickerTrack.innerHTML = `
+        <div class="ticker-segment">${segment}</div>
+        <div class="ticker-segment" aria-hidden="true">${segment}</div>
+      `;
+    }
+
+    function applyTheme(theme) {
+      document.body.setAttribute("data-theme", theme);
+      if (themeToggle) {
+        themeToggle.textContent = theme === "dark" ? "Mode clair" : "Mode sombre";
+      }
+      try {
+        localStorage.setItem("pascal-site-theme", theme);
+      } catch (error) {
+      }
+    }
+
+    function initTheme() {
+      let savedTheme = "light";
+      try {
+        savedTheme = localStorage.getItem("pascal-site-theme") || "light";
+      } catch (error) {
+      }
+      applyTheme(savedTheme === "dark" ? "dark" : "light");
+    }
+
+    function pickRandomTrack() {
+      return pianoTracks[Math.floor(Math.random() * pianoTracks.length)];
+    }
+
+    function prettyTrackName(encodedName) {
+      const decoded = decodeURIComponent(encodedName).replace(".mp3", "");
+      return decoded.replace(/_/g, " ");
+    }
+
+    function playRandomPianoTrack() {
+      if (!musicAudio || !musicTrackName || !musicPlayer || !pianoTracks.length) {
+        return;
+      }
+
+      const track = pickRandomTrack();
+      const trackUrl = pianoBasePath + track;
+      musicTrackName.textContent = prettyTrackName(track);
+      musicAudio.src = trackUrl;
+      musicPlayer.classList.remove("hidden");
+      musicAudio.play().catch(() => {
+      });
+    }
+
+    function categoryIcon(category) {
+      if (category === "Textures et fonds") return "🎨";
+      if (category === "Webmaster et HTML") return "🧰";
+      if (category === "Audio et musique") return "🎵";
+      if (category === "Videos et transitions") return "🎬";
+      if (category === "Avatars, emojis et stickers") return "😀";
+      if (category === "Icones et interfaces") return "✨";
+      if (category === "Galeries et wallpapers") return "🖼️";
+      if (category === "Images et PNG") return "🌈";
+      return "🌍";
+    }
+
+    function pickRandomItems(items, count) {
+      const copy = items.slice();
+      for (let index = copy.length - 1; index > 0; index -= 1) {
+        const swapIndex = Math.floor(Math.random() * (index + 1));
+        const temp = copy[index];
+        copy[index] = copy[swapIndex];
+        copy[swapIndex] = temp;
+      }
+      return copy.slice(0, count);
+    }
+
+    function buildFunGallery() {
+      if (!statsGallery) {
+        return;
+      }
+
+      const tones = ["sun", "mint", "peach", "sky", "rose", "sand"];
+      const pool = normalizedLinks.filter((item) => !isExternal(item.href));
+      const items = pickRandomItems(pool, Math.min(5, pool.length));
+
+      statsGallery.innerHTML = items.map((item, index) => `
+        <a class="fun-card ${tones[index % tones.length]}" href="${urlFor(item.href)}">
+          <div>
+            <span class="fun-card-kicker">${categoryIcon(item.category)} ${item.category}</span>
+          </div>
+          <div>
+            <strong class="fun-card-title">${item.text}</strong>
+            <span class="fun-card-path">${pathLabel(item.href)}</span>
+          </div>
+          <span class="fun-card-cta">Explorer cette page</span>
+        </a>
+      `).join("");
+    }
+
+    function buildHeroRandomVideo() {
+      const grid = document.getElementById("heroVideoGrid");
+      if (!grid || !heroVideoUrls.length) {
+        return;
+      }
+
+      const randomVideo = heroVideoUrls[Math.floor(Math.random() * heroVideoUrls.length)];
+      const card = document.createElement("div");
+      card.className = "hero-video-card";
+      card.innerHTML = `<iframe src="${randomVideo}" allowfullscreen></iframe>`;
+      grid.appendChild(card);
+    }
+
+    function startPascalBannerRotation() {
+      const img = document.getElementById("heroBannerImage");
+      if (!img || !pascalBannerImages.length) {
+        return;
+      }
+
+      const folder = "Les_Bannieres_De_Pascal/";
+
+      function changeBanner() {
+        const randomIndex = Math.floor(Math.random() * pascalBannerImages.length);
+        const path = folder + pascalBannerImages[randomIndex];
+        const preload = new Image();
+        preload.src = path;
+
+        preload.onload = () => {
+          img.classList.remove("visible");
+          setTimeout(() => {
+            img.src = path;
+            img.classList.add("visible");
+          }, 250);
+        };
+      }
+
+      changeBanner();
+      setInterval(changeBanner, 6000);
+    }
+
+    function updateFilter() {
+      const query = searchInput.value.trim().toLowerCase();
+      const sections = Array.from(catalogSections.querySelectorAll(".catalog-section"));
+      let visibleLinks = 0;
+
+      sections.forEach((section) => {
+        const cards = Array.from(section.querySelectorAll(".link-card"));
+        let sectionVisible = 0;
+
+        cards.forEach((card) => {
+          const matchesFilter = activeFilter === "Toutes" || card.dataset.category === activeFilter;
+          const matchesQuery = query === "" || card.dataset.search.includes(query);
+          const show = matchesFilter && matchesQuery;
+          card.classList.toggle("hidden", !show);
+          if (show) {
+            sectionVisible += 1;
+            visibleLinks += 1;
+          }
+        });
+
+        const count = section.querySelector(".count-value");
+        if (count) {
+          count.textContent = sectionVisible;
+        }
+        section.classList.toggle("hidden", sectionVisible === 0);
+      });
+
+      const suffix = visibleLinks > 1 ? "liens visibles" : "lien visible";
+      searchStatus.textContent = visibleLinks + " " + suffix + " sur " + normalizedLinks.length + " dans l'annuaire complet";
+      statVisible.textContent = visibleLinks;
+    }
+
+    function slugify(value) {
+      return value
+        .toLowerCase()
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "")
+        .replace(/[^a-z0-9]+/g, "-")
+        .replace(/^-+|-+$/g, "");
+    }
+
+    function escapeAttr(value) {
+      return value
+        .replace(/&/g, "&amp;")
+        .replace(/"/g, "&quot;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;");
+    }
+
+    function initReveal() {
+      if (observer) {
+        observer.disconnect();
+      }
+      observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+
+      Array.from(document.querySelectorAll(".reveal")).forEach((element) => {
+        element.classList.add("visible");
+        observer.observe(element);
+      });
+    }
+
+    function scrollToHashTarget() {
+      const hash = window.location.hash;
+      if (!hash || hash === "#") {
+        return;
+      }
+
+      const target = document.querySelector(hash);
+      if (!target) {
+        return;
+      }
+
+      setTimeout(() => {
+        target.scrollIntoView({ behavior: "smooth", block: "start" });
+      }, 80);
+    }
+
+    function finishLoading() {
+      loaderMessage.textContent = "Catalogue charge.";
+      pageContent.classList.remove("loading");
+      loaderOverlay.classList.add("hidden");
+    }
+
+    function failLoading() {
+      loaderMessage.textContent = "Le catalogue complet n'a pas pu etre charge.";
+      loaderError.classList.remove("hidden");
+      pageContent.classList.remove("loading");
+    }
+
+    if (!links.length) {
+      failLoading();
+    } else {
+      loaderMessage.textContent = "Generation des blocs et des filtres...";
+
+      buildNews();
+      buildTopSite();
+      buildOverview();
+      buildChips();
+      buildCatalog();
+      buildTicker();
+      buildFunGallery();
+      buildHeroRandomVideo();
+      startPascalBannerRotation();
+      initTheme();
+      initReveal();
+      scrollToHashTarget();
+
+      animateNumber(statLinks, normalizedLinks.length);
+      animateNumber(statCats, categoryOrder.filter((name) => (grouped.get(name) || []).length).length);
+      statVisible.textContent = normalizedLinks.length;
+      updateFilter();
+
+      searchInput.addEventListener("input", updateFilter);
+      if (galleryRefresh) {
+        galleryRefresh.addEventListener("click", buildFunGallery);
+      }
+      if (themeToggle) {
+        themeToggle.addEventListener("click", () => {
+          const nextTheme = document.body.getAttribute("data-theme") === "dark" ? "light" : "dark";
+          applyTheme(nextTheme);
+        });
+      }
+      if (randomMusicButton) {
+        randomMusicButton.addEventListener("click", playRandomPianoTrack);
+      }
+      window.addEventListener("hashchange", scrollToHashTarget);
+
+      setTimeout(finishLoading, 220);
+    }
+  </script>
+</body>
+</html>
