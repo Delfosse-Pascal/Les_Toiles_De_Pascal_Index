@@ -2526,5 +2526,21 @@
     {
         "href":  "Histoires_Mysterieuses_2026/index.html",
         "text":  "Histoires Mysterieuses 2026"
+    },
+    {
+        "href":  "Generateur_De_Mot_De_Passe/index.html",
+        "text":  "Generateur De Mot De Passe"
+    },
+    {
+        "href":  "3183_BD_Complete_224_Col/index.html",
+        "text":  "3183 BD Complete 224 Cat"
+    },
+    {
+        "href":  "Jeux_Navigateur_Gratuit_2026_AI/index.html",
+        "text":  "Jeux Navigateur Gratuit 2026 AI"
+    },
+    {
+        "href":  "FreeFrontendPage_01_10/index.html",
+        "text":  "FreeFrontendPage"
     }
 ];
