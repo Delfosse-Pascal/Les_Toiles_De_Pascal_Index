@@ -2578,5 +2578,21 @@
     {
         "href":  "67_Dhtml_Script_Exploration_2026/index.html",
         "text":  "67 Dhtml Script Exploration 2026"
+    },
+    {
+        "href":  "3555_Horreurs/index.html",
+        "text":  "3555 Horreurs"
+    },
+    {
+        "href":  "La_Coulerée_Des_Merveilles/index.html",
+        "text":  "La Coulerée Des Merveilles"
+    },
+    {
+        "href":  "2933_Monstres_PnG/index.html",
+        "text":  "2933 Monstres PnG"
+    },
+    {
+        "href":  "Silence_On_Image_3951/index.html",
+        "text":  "Silence On Image 3951"
     }
 ];
