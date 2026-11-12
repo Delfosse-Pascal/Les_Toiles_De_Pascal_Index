@@ -2574,5 +2574,9 @@
     {
         "href":  "34_Dtml_Haut_De_Game_URL/index.html",
         "text":  "34 Dtml Haut De Game URL"
+    },
+    {
+        "href":  "67_Dhtml_Script_Exploration_2026/index.html",
+        "text":  "67 Dhtml Script Exploration 2026"
     }
 ];
