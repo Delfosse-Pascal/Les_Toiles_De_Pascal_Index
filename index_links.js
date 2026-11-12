@@ -1197,7 +1197,7 @@
     },
     {
         "href":  "menusociaux/index.html",
-        "text":  "menusociaux"
+        "text":  "Menu Sociaux"
     },
     {
         "href":  "2815_Avatars_2025/index.html",
@@ -2594,5 +2594,17 @@
     {
         "href":  "Silence_On_Image_3951/index.html",
         "text":  "Silence On Image 3951"
+    },
+    {
+        "href":  "7438_JPG_PNG_GIF_Classer/index.html",
+        "text":  "7438 JPG PNG GIF Classer"
+    },
+    {
+        "href":  "3200_B_Gif_Animer/index.html",
+        "text":  "3200 B Gif Animer"
+    },
+    {
+        "href":  "Collection_7995_Polices_TTF_OTF/index.html",
+        "text":  "Collection 7995 Polices TTF OTF"
     }
 ];
