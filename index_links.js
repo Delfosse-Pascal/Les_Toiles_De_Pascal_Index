@@ -1497,7 +1497,7 @@
     },
     {
         "href":  "Muse_du_song_histoire/index.htm",
-        "text":  "MusÃ©e Du Song_histoire"
+        "text":  "Musée Du Song_histoire"
     },
     {
         "href":  "Piano_Les_Toiles_De_Pascal/index.html",
