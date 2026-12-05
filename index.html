@@ -1728,8 +1728,9 @@
     }
 
     function buildNews() {
-      // Les nouveaux liens sont ajoutés en fin de index_links.js : les 6 derniers, le plus récent d'abord.
-      const newsItems = links.slice(-6).reverse()
+      // Les nouveaux liens sont ajoutés en fin de index_links.js : les NEWS_COUNT derniers, le plus récent d'abord.
+      const NEWS_COUNT = 8;
+      const newsItems = links.slice(-NEWS_COUNT).reverse()
         .map((link) => normalizedLinks.find((item) => item.href === link.href))
         .filter(Boolean);
 
