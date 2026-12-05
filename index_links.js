@@ -2324,7 +2324,7 @@
         "text":  "Le Sport PnG"
     },
     {
-        "href":  "Index_De_Folie_De_Pascal/index.html",
+        "href":  "De_Folie_De_Pascal/index.html",
         "text":  "Index De Folie De Pascal"
     },
     {
@@ -2606,5 +2606,41 @@
     {
         "href":  "Collection_7995_Polices_TTF_OTF/index.html",
         "text":  "Collection 7995 Polices TTF OTF"
+    },
+    {
+        "href":  "4820_Cursor_Packs/index.html",
+        "text":  "4820 Cursor Packs"
+    },
+    {
+        "href":  "Les_Oeuvres_De_Pascal/index.html",
+        "text":  "Les Oeuvres De Pascal"
+    },
+    {
+        "href":  "92_Art_Tableaux_Cadre/index.html",
+        "text":  "92 Art Tableaux Cadre"
+    },
+    {
+        "href":  "521_Pianno_En_Video/index.html",
+        "text":  "521 Pianno En Video"
+    },
+    {
+        "href":  "149_Les_Paroles_Sage/index.html",
+        "text":  "149 Les Paroles Sage"
+    },
+    {
+        "href":  "100_Exploit_Moto/index.html",
+        "text":  "100 Exploit Moto"
+    },
+    {
+        "href":  "1244_Ambien_Web/index.html",
+        "text":  "1244 Ambien Web"
+    },
+    {
+        "href":  "25678_Pdfs_Pss_Zip/index.html",
+        "text":  "25678 Pdfs Pss Zip"
+    },
+    {
+        "href":  "8350_SheetMusic_Midi_Pdf_Sound/index.html",
+        "text":  "8350 SheetMusic Midi Pdf Sound"
     }
 ];

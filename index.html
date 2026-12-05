@@ -1537,15 +1537,6 @@
 
   <script src="index_links.js"></script>
   <script>
-    const newsPaths = [
-      "6000_Stickers_News_A/index.html",
-      "6000_Stickers_News_B/index.html",
-      "6000_Stickers_News_C/index.html",
-      "6000_Texture_Pastel/index.html",
-      "Musique_Finale_2026/index.html",
-      "HTML_45_Template_De_Qualiter/zip.html"
-    ];
-
     const topSitePaths = [
       "609_Templates_Gratuit_Html/index.html",
       "La_Musique_Libre/index.html",
@@ -1737,8 +1728,9 @@
     }
 
     function buildNews() {
-      const newsItems = newsPaths
-        .map((path) => normalizedLinks.find((item) => item.href === path))
+      // Les nouveaux liens sont ajoutés en fin de index_links.js : les 6 derniers, le plus récent d'abord.
+      const newsItems = links.slice(-6).reverse()
+        .map((link) => normalizedLinks.find((item) => item.href === link.href))
         .filter(Boolean);
 
       newsGrid.innerHTML = newsItems.map((item) => `
