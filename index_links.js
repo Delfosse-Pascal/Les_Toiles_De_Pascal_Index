@@ -2674,5 +2674,9 @@
     {
         "href":  "Script_Jquery_Javascript/index.html",
         "text":  "Script Jquery Javascript"
+    },
+    {
+        "href":  "Jqueryscript_2026_2/index.html",
+        "text":  "Jqueryscript 2026 2"
     }
 ];
