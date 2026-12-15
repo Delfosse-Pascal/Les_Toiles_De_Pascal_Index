@@ -2678,5 +2678,9 @@
     {
         "href":  "Jqueryscript_2026_2/index.html",
         "text":  "Jqueryscript 2026 2"
+    },
+    {
+        "href":  "La_Magie_De_Pascal/index.html",
+        "text":  "La Magie De Pascal"
     }
 ];
