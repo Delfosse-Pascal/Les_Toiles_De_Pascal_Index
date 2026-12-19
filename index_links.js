@@ -2702,5 +2702,9 @@
     {
         "href":  "51_Gradient_Collection/index.html",
         "text":  "51 Gradient Collection"
+    },
+    {
+        "href":  "Galerie_Des_Nuances/index.html",
+        "text":  "Galerie Des Nuances"
     }
 ];
