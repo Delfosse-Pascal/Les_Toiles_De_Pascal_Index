@@ -2706,5 +2706,13 @@
     {
         "href":  "Galerie_Des_Nuances/index.html",
         "text":  "Galerie Des Nuances"
+    },
+    {
+        "href":  "PostScript_PDF_1618/index.html",
+        "text":  "PostScript PDF 1618"
+    },
+    {
+        "href":  "2420_Mp3_Bruitages/index.html",
+        "text":  "2420 Mp3 Bruitages"
     }
 ];
