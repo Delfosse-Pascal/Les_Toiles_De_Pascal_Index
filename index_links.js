@@ -2694,5 +2694,13 @@
     {
         "href":  "000_Html/index.html",
         "text":  "000 Html"
+    },
+    {
+        "href":  "Html_32_Scripts/index.html",
+        "text":  "Html 32 Scripts"
+    },
+    {
+        "href":  "51_Gradient_Collection/index.html",
+        "text":  "51 Gradient Collection"
     }
 ];
