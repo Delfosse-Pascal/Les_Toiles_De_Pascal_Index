@@ -2714,5 +2714,13 @@
     {
         "href":  "2420_Mp3_Bruitages/index.html",
         "text":  "2420 Mp3 Bruitages"
+    },
+    {
+        "href":  "Curseur_666_3D_13182/index.html",
+        "text":  "Curseur 666 3D 13182"
+    },
+    {
+        "href":  "320_Curseurs_SVG/index.html",
+        "text":  "320 Curseurs SVG"
     }
 ];
