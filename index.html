@@ -1535,7 +1535,8 @@
     </section>
   </div>
 
-  <script src="index_links.js"></script>
+  <!-- Charge toujours la derniere liste (evite le cache de pCloud) -->
+  <script>document.write('<script src="index_links.js?v=' + Date.now() + '"><\/script>');</script>
   <script>
     const topSitePaths = [
       "609_Templates_Gratuit_Html/index.html",
