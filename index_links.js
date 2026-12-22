@@ -2722,5 +2722,21 @@
     {
         "href":  "320_Curseurs_SVG/index.html",
         "text":  "320 Curseurs SVG"
+    },
+    {
+        "href":  "88_Emma_Delune_Officiel/index.html",
+        "text":  "88 Emma Delune Officiel"
+    },
+    {
+        "href":  "PostScript_Ps_1548/index.html",
+        "text":  "PostScript Ps 1548"
+    },
+    {
+        "href":  "Dhtml_Script_Exploration/index.html",
+        "text":  "Dhtml Script Exploration"
+    },
+    {
+        "href":  "Diverse_Images/index.html",
+        "text":  "Diverse Images"
     }
 ];
