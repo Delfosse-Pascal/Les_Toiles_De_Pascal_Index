@@ -2738,5 +2738,17 @@
     {
         "href":  "Diverse_Images/index.html",
         "text":  "Diverse Images"
+    },
+    {
+        "href":  "Curseur_2026_66765/index.html",
+        "text":  "Curseur 2026 66765"
+    },
+    {
+        "href":  "5689_Effet_Sonore_Rare/index.html",
+        "text":  "5689 Effet Sonore Rare"
+    },
+    {
+        "href":  "Archives_MiDi_887/index.html",
+        "text":  "Archives MiDi 887"
     }
 ];
