@@ -2750,5 +2750,17 @@
     {
         "href":  "Archives_MiDi_887/index.html",
         "text":  "Archives MiDi 887"
+    },
+    {
+        "href":  "ScreenShot_Du_Site/galerie.html",
+        "text":  "ScreenShot Du Site"
+    },
+    {
+        "href":  "Souviens_Toi_Video_Nostalgique/index.html",
+        "text":  "Souviens Toi Video Nostalgique"
+    },
+    {
+        "href":  "Programme_Outils_Gratuits/index.html",
+        "text":  "Programme Outils Gratuits"
     }
 ];
